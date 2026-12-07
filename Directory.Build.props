@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <Authors>Benny Skjold Tordrup</Authors>
+    <Owners>Benny Skjold Tordrup</Owners>
+    <Copyright>© $([System.DateTime]::Now.ToString("yyyy")) Benny Skjold Tordrup</Copyright>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+</Project>

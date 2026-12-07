@@ -1,0 +1,20 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "RELAY_ENABLED": "true",
+    "KEY_VAULT_URI": "https://kv-benny-tordrup-fb-dk01.vault.azure.net/",
+    "KEY_VAULT_PEM_SECRET_NAME": "github-app-private-key-pem",
+    "GITHUB_APP_ID": "<github-app-id>",
+    "GITHUB_INSTALLATION_ID": "<github-installation-id>",
+    "INTAKE_REPO_OWNER": "benny-tordrup",
+    "INTAKE_REPO_NAME": "releases",
+    "ALLOWED_PROJECTS": "mdviewer,lektieplanner,bestoframework",
+    "BENNY_TORDRUP_RELAY_CLIENT_KEYS": "",
+    "MAX_REQUESTS_PER_IP_PER_HOUR": "20",
+    "PQC_OUTBOX_ENABLED": "false",
+    "KEY_VAULT_PQC_MLKEM_SECRET_NAME": "pqc-outbox-mlkem768-seed",
+    "KEY_VAULT_PQC_X25519_SECRET_NAME": "pqc-outbox-x25519-key"
+  }
+}
